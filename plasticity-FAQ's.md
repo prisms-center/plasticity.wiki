@@ -1,3 +1,8 @@
+Question: I am getting "to_string" error during compile/link. What to do?
+<blockquote>
+This is due to a minor issue with to_string being available in both std:: and boost:: libraries. We are working on fixing the namespaces correctly. Untill then if you get his error, replace the two occurrences of "std::to_string" with "boost::to_string" or vice-versa in the file /src/utilityObjects/crystalOrientationsIO.cc. We will fix this in our next code update.
+</blockquote>
+
 Question: Why is my code slow? Or why is debug mode slow?
 <blockquote>
 Are you in debug mode?. Debug mode is only for development. Run in release mode (make release; make run). 
